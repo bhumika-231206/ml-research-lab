@@ -22,3 +22,8 @@
 
 All future studies must state the estimand, baselines, split boundary, metrics, limits,
 dependency requirements and reviewer-visible evidence. Negative results remain in the report.
+
+## Completed: research infrastructure and real-data validation
+- Offline interactive evidence dashboard, local SQLite tracking and one-command reproduction.
+- Wine and Iris benchmark validation, ten stratified split seeds each, dataset fingerprints.
+- Total: 13 study/benchmark protocols and 130 trials per full reproduction.

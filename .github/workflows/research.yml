@@ -33,8 +33,16 @@ jobs:
           python -m pip check
       - name: Regression and evidence tests
         run: python -m unittest discover -s tests -v
-      - name: Reproduce all 110 trials
+      - name: Reproduce all 130 trials and build local registry/dashboard
         run: |
-          python -m research_lab.report --output generated
-          python -m research_lab.verify generated/evidence.json
-          cat generated/README.md generated/CONTRASTS.md >> "$GITHUB_STEP_SUMMARY"
+          python -m research_lab.pipeline --output generated --db .lab/ci.sqlite3 --dashboard generated-dashboard/index.html
+          cat generated/README.md generated/CONTRASTS.md generated/validation/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Interactive dashboard smoke test
+        run: |
+          python -c 'from pathlib import Path; s=Path("dashboard/index.html").read_text(); Path("/tmp/lab-dashboard.js").write_text(s.split("<script>")[1].split("</script>")[0])'
+          node --check /tmp/lab-dashboard.js
+          if command -v google-chrome >/dev/null 2>&1; then
+            python tests/browser_smoke.py generated-dashboard/index.html
+          else
+            echo "Browser binary unavailable; syntax and Python evidence checks passed." >> "$GITHUB_STEP_SUMMARY"
+          fi

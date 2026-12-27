@@ -1,0 +1,1301 @@
+{
+  "datasets": {
+    "iris": {
+      "class_counts": [
+        50,
+        50,
+        50
+      ],
+      "features": 4,
+      "rows": 150,
+      "sha256": "aa06b8008ceba42efc654be0f83fdafc786239c9e8f13146044d078f5aab8f23"
+    },
+    "wine": {
+      "class_counts": [
+        59,
+        71,
+        48
+      ],
+      "features": 13,
+      "rows": 178,
+      "sha256": "3a28849ef2366c4b9d4e382b3fa5624a66f693c04d7fdcf43c529bbb0bb338d7"
+    }
+  },
+  "schema_version": 2,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    83,
+    97,
+    101
+  ],
+  "summary": {
+    "iris": {
+      "forest_clean": {
+        "balanced_accuracy": {
+          "mean": 0.953333,
+          "sd": 0.026605
+        },
+        "log_loss": {
+          "mean": 0.123931,
+          "sd": 0.044916
+        },
+        "macro_f1": {
+          "mean": 0.953207,
+          "sd": 0.026739
+        }
+      },
+      "forest_missing20": {
+        "balanced_accuracy": {
+          "mean": 0.831111,
+          "sd": 0.049358
+        },
+        "log_loss": {
+          "mean": 0.913928,
+          "sd": 0.627101
+        },
+        "macro_f1": {
+          "mean": 0.833666,
+          "sd": 0.047145
+        }
+      },
+      "forest_shift2": {
+        "balanced_accuracy": {
+          "mean": 0.953333,
+          "sd": 0.028593
+        },
+        "log_loss": {
+          "mean": 0.13412,
+          "sd": 0.041712
+        },
+        "macro_f1": {
+          "mean": 0.953197,
+          "sd": 0.028721
+        }
+      },
+      "logistic_clean": {
+        "balanced_accuracy": {
+          "mean": 0.948889,
+          "sd": 0.027815
+        },
+        "log_loss": {
+          "mean": 0.162819,
+          "sd": 0.020152
+        },
+        "macro_f1": {
+          "mean": 0.948777,
+          "sd": 0.027937
+        }
+      },
+      "logistic_missing20": {
+        "balanced_accuracy": {
+          "mean": 0.831111,
+          "sd": 0.035058
+        },
+        "log_loss": {
+          "mean": 0.362234,
+          "sd": 0.046463
+        },
+        "macro_f1": {
+          "mean": 0.831951,
+          "sd": 0.034321
+        }
+      },
+      "logistic_shift2": {
+        "balanced_accuracy": {
+          "mean": 0.951111,
+          "sd": 0.027317
+        },
+        "log_loss": {
+          "mean": 0.16645,
+          "sd": 0.022066
+        },
+        "macro_f1": {
+          "mean": 0.950957,
+          "sd": 0.027438
+        }
+      },
+      "prior_clean": {
+        "balanced_accuracy": {
+          "mean": 0.333333,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.098612,
+          "sd": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.166667,
+          "sd": 0.0
+        }
+      },
+      "prior_missing20": {
+        "balanced_accuracy": {
+          "mean": 0.333333,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.098612,
+          "sd": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.166667,
+          "sd": 0.0
+        }
+      },
+      "prior_shift2": {
+        "balanced_accuracy": {
+          "mean": 0.333333,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.098612,
+          "sd": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.166667,
+          "sd": 0.0
+        }
+      }
+    },
+    "wine": {
+      "forest_clean": {
+        "balanced_accuracy": {
+          "mean": 0.983069,
+          "sd": 0.013786
+        },
+        "log_loss": {
+          "mean": 0.155892,
+          "sd": 0.020498
+        },
+        "macro_f1": {
+          "mean": 0.982181,
+          "sd": 0.01466
+        }
+      },
+      "forest_missing20": {
+        "balanced_accuracy": {
+          "mean": 0.959101,
+          "sd": 0.022968
+        },
+        "log_loss": {
+          "mean": 0.273241,
+          "sd": 0.027151
+        },
+        "macro_f1": {
+          "mean": 0.961446,
+          "sd": 0.020776
+        }
+      },
+      "forest_shift2": {
+        "balanced_accuracy": {
+          "mean": 0.970899,
+          "sd": 0.012779
+        },
+        "log_loss": {
+          "mean": 0.198363,
+          "sd": 0.0274
+        },
+        "macro_f1": {
+          "mean": 0.967497,
+          "sd": 0.014216
+        }
+      },
+      "logistic_clean": {
+        "balanced_accuracy": {
+          "mean": 0.983545,
+          "sd": 0.015661
+        },
+        "log_loss": {
+          "mean": 0.068357,
+          "sd": 0.017713
+        },
+        "macro_f1": {
+          "mean": 0.983582,
+          "sd": 0.015661
+        }
+      },
+      "logistic_missing20": {
+        "balanced_accuracy": {
+          "mean": 0.943862,
+          "sd": 0.038202
+        },
+        "log_loss": {
+          "mean": 0.149525,
+          "sd": 0.046526
+        },
+        "macro_f1": {
+          "mean": 0.946182,
+          "sd": 0.035961
+        }
+      },
+      "logistic_shift2": {
+        "balanced_accuracy": {
+          "mean": 0.949206,
+          "sd": 0.027797
+        },
+        "log_loss": {
+          "mean": 0.145892,
+          "sd": 0.055346
+        },
+        "macro_f1": {
+          "mean": 0.942126,
+          "sd": 0.032217
+        }
+      },
+      "prior_clean": {
+        "balanced_accuracy": {
+          "mean": 0.333333,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.08983,
+          "sd": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.186667,
+          "sd": 0.0
+        }
+      },
+      "prior_missing20": {
+        "balanced_accuracy": {
+          "mean": 0.333333,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.08983,
+          "sd": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.186667,
+          "sd": 0.0
+        }
+      },
+      "prior_shift2": {
+        "balanced_accuracy": {
+          "mean": 0.333333,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.08983,
+          "sd": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.186667,
+          "sd": 0.0
+        }
+      }
+    }
+  },
+  "trials": {
+    "iris": [
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.06150183152614288,
+            "macro_f1": 0.9777530589543938
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.8444444444444444,
+            "log_loss": 1.0395498383050463,
+            "macro_f1": 0.8464607464607464
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.0751342671051542,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.1476608097099049,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.7999999999999999,
+            "log_loss": 0.3932519878777146,
+            "macro_f1": 0.8051282051282053
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.14872240647156248,
+            "macro_f1": 0.9777530589543938
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 11
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.09368589184850963,
+            "macro_f1": 1.0
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.7999999999999999,
+            "log_loss": 0.5817457802635398,
+            "macro_f1": 0.8051282051282053
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.11122676072672945,
+            "macro_f1": 1.0
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.17407317552785345,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8222222222222223,
+            "log_loss": 0.42136607224881795,
+            "macro_f1": 0.826120857699805
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.2013060857588287,
+            "macro_f1": 0.9326599326599326
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 23
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.11089431572729334,
+            "macro_f1": 0.9555555555555556
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.8888888888888888,
+            "log_loss": 0.3847967867258612,
+            "macro_f1": 0.8877665544332212
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.09827773944175938,
+            "macro_f1": 0.9555555555555556
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.1437387769523375,
+            "macro_f1": 0.9555555555555556
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8222222222222223,
+            "log_loss": 0.33400462563694633,
+            "macro_f1": 0.8148148148148148
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.14077423771348527,
+            "macro_f1": 0.9555555555555556
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 37
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9111111111111111,
+            "log_loss": 0.13413222784283207,
+            "macro_f1": 0.9107142857142857
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.7999999999999999,
+            "log_loss": 0.31974284580936174,
+            "macro_f1": 0.804958804958805
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9111111111111111,
+            "log_loss": 0.14113861380034867,
+            "macro_f1": 0.9107142857142857
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9111111111111111,
+            "log_loss": 0.1788651861835,
+            "macro_f1": 0.9107142857142857
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.7999999999999999,
+            "log_loss": 0.3418204332897596,
+            "macro_f1": 0.8017760617760619
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9111111111111111,
+            "log_loss": 0.18093330202968566,
+            "macro_f1": 0.9107142857142857
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 41
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.09502415830774087,
+            "macro_f1": 0.9555555555555556
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.7777777777777778,
+            "log_loss": 2.0106623052380694,
+            "macro_f1": 0.7819103313840156
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.12030321606377815,
+            "macro_f1": 0.9332591768631814
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.17315545913367303,
+            "macro_f1": 0.9332591768631814
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8666666666666667,
+            "log_loss": 0.36728558981285064,
+            "macro_f1": 0.8693528693528694
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.1752669582896422,
+            "macro_f1": 0.9553571428571429
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 53
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.14979995871865842,
+            "macro_f1": 0.9332591768631814
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.8222222222222223,
+            "log_loss": 1.1249003288328867,
+            "macro_f1": 0.8210983397190293
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.16370871533922043,
+            "macro_f1": 0.9332591768631814
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.1964079621403876,
+            "macro_f1": 0.9332591768631814
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8222222222222223,
+            "log_loss": 0.41120070586551877,
+            "macro_f1": 0.8210983397190293
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.1939541376836953,
+            "macro_f1": 0.9332591768631814
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 67
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9555555555555556,
+            "log_loss": 0.14595673328611397,
+            "macro_f1": 0.9555555555555556
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.7555555555555555,
+            "log_loss": 1.1830215946085603,
+            "macro_f1": 0.7623931623931623
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.16287876853532118,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.1303903771851373,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.7777777777777778,
+            "log_loss": 0.41766711506614707,
+            "macro_f1": 0.7819103313840156
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.13852714366238525,
+            "macro_f1": 0.9777530589543938
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 79
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.18944763104295742,
+            "macro_f1": 0.9332591768631814
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.8666666666666667,
+            "log_loss": 1.8108427405038934,
+            "macro_f1": 0.8692460317460317
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.1933224620929984,
+            "macro_f1": 0.9332591768631814
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.17028756416895252,
+            "macro_f1": 0.9332591768631814
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8444444444444444,
+            "log_loss": 0.32901245978933635,
+            "macro_f1": 0.8428731762065095
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.16991997260550845,
+            "macro_f1": 0.9332591768631814
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 83
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.07143294689120236,
+            "macro_f1": 0.9777530589543938
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9111111111111111,
+            "log_loss": 0.3123568710207251,
+            "macro_f1": 0.9105436081242533
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.0881126532361229,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.14535480537250145,
+            "macro_f1": 0.9777530589543938
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8666666666666666,
+            "log_loss": 0.314008388913371,
+            "macro_f1": 0.8676721970839617
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.14756013299037984,
+            "macro_f1": 1.0
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 97
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.18743351844810002,
+            "macro_f1": 0.9326599326599326
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.8444444444444444,
+            "log_loss": 0.3716638281697332,
+            "macro_f1": 0.8471582181259601
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.1871007673578728,
+            "macro_f1": 0.9326599326599326
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9111111111111111,
+            "log_loss": 0.16825804870126665,
+            "macro_f1": 0.9107142857142857
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.888888888888889,
+            "log_loss": 0.2927240784320939,
+            "macro_f1": 0.8887652947719689
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.16753202210459303,
+            "macro_f1": 0.9332591768631814
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0986122886681096,
+            "macro_f1": 0.16666666666666666
+          }
+        },
+        "seed": 101
+      }
+    ],
+    "wine": [
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9629629629629629,
+            "log_loss": 0.18191803277472693,
+            "macro_f1": 0.9652406417112299
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9185185185185185,
+            "log_loss": 0.2967999586758927,
+            "macro_f1": 0.9275971258068445
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9629629629629629,
+            "log_loss": 0.22064715114055367,
+            "macro_f1": 0.9652406417112299
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9592592592592593,
+            "log_loss": 0.07855796053277671,
+            "macro_f1": 0.9638304224511122
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9407407407407407,
+            "log_loss": 0.12867284706192061,
+            "macro_f1": 0.9466756817669597
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.07242563495493093,
+            "macro_f1": 0.981117230527144
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 11
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9814814814814815,
+            "log_loss": 0.16282043147074912,
+            "macro_f1": 0.9827242524916944
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9814814814814815,
+            "log_loss": 0.2235730260887949,
+            "macro_f1": 0.9827242524916944
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.223493517960302,
+            "macro_f1": 0.9657894736842105
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.054682325835991544,
+            "macro_f1": 0.981117230527144
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9656084656084656,
+            "log_loss": 0.1003872786318477,
+            "macro_f1": 0.9656084656084656
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9206349206349206,
+            "log_loss": 0.14537518378640576,
+            "macro_f1": 0.908480595980596
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 23
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.14700299958920385,
+            "macro_f1": 0.9828609096901779
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9814814814814815,
+            "log_loss": 0.27253112343569214,
+            "macro_f1": 0.9827242524916944
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.17331751686338243,
+            "macro_f1": 0.9828609096901779
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.05453189203338185,
+            "macro_f1": 1.0
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.947089947089947,
+            "log_loss": 0.1403483900663066,
+            "macro_f1": 0.9481727574750831
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.10550215260132108,
+            "macro_f1": 0.9657894736842105
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 37
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.15993800735915645,
+            "macro_f1": 1.0
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9592592592592593,
+            "log_loss": 0.2824814640049797,
+            "macro_f1": 0.9638304224511122
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.21344918053540646,
+            "macro_f1": 0.9635716361522814
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.054625507698095176,
+            "macro_f1": 1.0
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.12503371903978622,
+            "macro_f1": 0.9794967381174278
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.11661443671600541,
+            "macro_f1": 0.9828609096901779
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 41
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9814814814814815,
+            "log_loss": 0.18004483696188917,
+            "macro_f1": 0.9827242524916944
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9433862433862433,
+            "log_loss": 0.31981670051007466,
+            "macro_f1": 0.94499815430048
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9523809523809524,
+            "log_loss": 0.22874241075501847,
+            "macro_f1": 0.944516632016632
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.07350576535824922,
+            "macro_f1": 1.0
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8767195767195767,
+            "log_loss": 0.22959156144519013,
+            "macro_f1": 0.8852695345448969
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.13312687966137432,
+            "macro_f1": 0.9625
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 53
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.11535011900454153,
+            "macro_f1": 1.0
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9656084656084656,
+            "log_loss": 0.2657121444572258,
+            "macro_f1": 0.9638504864311316
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.15040403921603904,
+            "macro_f1": 0.981117230527144
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.04835890217096036,
+            "macro_f1": 1.0
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9497354497354498,
+            "log_loss": 0.1197967855076091,
+            "macro_f1": 0.9452526132404181
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9523809523809524,
+            "log_loss": 0.10694239506024444,
+            "macro_f1": 0.944516632016632
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 67
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 1.0,
+            "log_loss": 0.15054282178974956,
+            "macro_f1": 1.0
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.247593334806298,
+            "macro_f1": 0.9807538091419407
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.17476677446096375,
+            "macro_f1": 0.981117230527144
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.057825358162397505,
+            "macro_f1": 0.9807538091419407
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.15518216407283492,
+            "macro_f1": 0.9807538091419407
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9523809523809524,
+            "log_loss": 0.11831871294510668,
+            "macro_f1": 0.9487179487179488
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 79
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.15464827253584812,
+            "macro_f1": 0.9635716361522814
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.28312058362961595,
+            "macro_f1": 0.9828609096901779
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9523809523809524,
+            "log_loss": 0.19057136727233812,
+            "macro_f1": 0.9460624265378086
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.07870539848443689,
+            "macro_f1": 0.9657894736842105
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.09309694185598333,
+            "macro_f1": 0.9828609096901779
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9047619047619048,
+            "log_loss": 0.22913916368827655,
+            "macro_f1": 0.8902777777777778
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408548,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 83
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.17190755649007078,
+            "macro_f1": 0.9635716361522814
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9460317460317459,
+            "log_loss": 0.2866518100785167,
+            "macro_f1": 0.9443785248663298
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.22494320587402183,
+            "macro_f1": 0.9635716361522814
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9777777777777779,
+            "log_loss": 0.1063474363640698,
+            "macro_f1": 0.9807538091419407
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.9396825396825396,
+            "log_loss": 0.20476648329169184,
+            "macro_f1": 0.9439256532279788
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9206349206349206,
+            "log_loss": 0.2323974803862054,
+            "macro_f1": 0.908480595980596
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408553,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408553,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.0898298297408553,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 97
+      },
+      {
+        "measurements": {
+          "forest_clean": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.13474323172355834,
+            "macro_f1": 0.981117230527144
+          },
+          "forest_missing20": {
+            "balanced_accuracy": 0.9333333333333332,
+            "log_loss": 0.25412726662626733,
+            "macro_f1": 0.9407407407407407
+          },
+          "forest_shift2": {
+            "balanced_accuracy": 0.9841269841269842,
+            "log_loss": 0.18329271104481698,
+            "macro_f1": 0.981117230527144
+          },
+          "logistic_clean": {
+            "balanced_accuracy": 0.9682539682539683,
+            "log_loss": 0.07643185980490524,
+            "macro_f1": 0.9635716361522814
+          },
+          "logistic_missing20": {
+            "balanced_accuracy": 0.8793650793650793,
+            "log_loss": 0.19837787846927796,
+            "macro_f1": 0.8838080504747171
+          },
+          "logistic_shift2": {
+            "balanced_accuracy": 0.9365079365079364,
+            "log_loss": 0.19907821000996395,
+            "macro_f1": 0.9285185668886857
+          },
+          "prior_clean": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_missing20": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          },
+          "prior_shift2": {
+            "balanced_accuracy": 0.3333333333333333,
+            "log_loss": 1.089829829740855,
+            "macro_f1": 0.18666666666666668
+          }
+        },
+        "seed": 101
+      }
+    ]
+  }
+}

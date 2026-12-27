@@ -9,7 +9,7 @@ This lab investigates *when* common ML evaluation practices become misleading, u
 controlled experiments with held-out data, explicit baselines, fixed seeds, and documented limitations.
 It is a learning and reproducibility project, not a published paper or production benchmark.
 
-**11 studies · 110 repeated trials · CPU-only · automated reproduction**
+**11 controlled studies + 2 real-data benchmarks · 130 repeated trials · CPU-only**
 
 ![Three foundational experiment panels](results/summary.svg)
 
@@ -42,6 +42,24 @@ It is a learning and reproducibility project, not a published paper or productio
 The calibration and CPU inference studies use scikit-learn's bundled optical digits data. All other studies use synthetic data by design. No medical, financial or production performance claims are made.
 Repeated split results are descriptive and not independent confidence intervals.
 
+## Real-data validation
+
+Two additional independent benchmark datasets (not used in the original 11 studies):
+Wine (178 observations, 13 features), Iris (150 observations, 4 features). The original clean measurements are real; missingness and feature shifts are simulated. Ten repeated stratified holdouts, three fixed classifiers, and three conditions per split.
+
+| Benchmark / logistic regression | Clean macro F1 | 20% random missingness | +1 fit SD on first two features |
+|---|---:|---:|---:|
+| Wine | 0.984 | 0.946 | 0.942 |
+| Iris | 0.949 | 0.832 | 0.951 |
+
+[Validation results](results/validation/README.md) · [Dataset provenance and protocol](docs/VALIDATION_PROTOCOL.md)
+
+## Interactive research dashboard
+
+A standalone offline HTML evidence explorer — no account, server, deployment, browser extensions, or paid service required. Download [dashboard/index.html](dashboard/index.html) (use GitHub's raw download) and open the local file in a browser. Filter 13 studies, choose metrics, examine seed-level variation, and export CSV.
+
+A local SQLite registry deduplicates immutable evidence by SHA-256 and supports run comparison. The one-command pipeline below verifies frozen evidence before registering a new run and generating a separate multi-run dashboard.
+
 ## Reproduce
 
 Python 3.12, CPU only. No service credentials, paid services or dataset downloads are needed.
@@ -52,11 +70,10 @@ macOS/Linux: `source .venv/bin/activate`):
 python -m venv .venv
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python -m research_lab.report --output generated
-python -m research_lab.verify generated/evidence.json
+python -m research_lab.pipeline
 ```
 
-The commands after venv creation assume it is activated. For a fast exploratory run,
+The commands after venv creation assume it is activated. The pipeline creates `generated/`, `.lab/runs.sqlite3`, and `generated-dashboard/index.html`; open the latter locally. See [tracking and dashboard guide](docs/DASHBOARD.md) for importing and comparing evidence. For a fast exploratory run,
 use `python -m research_lab.report --quick --output generated` (two seeds; not comparable
 to the frozen ten-seed snapshot).
 
@@ -66,6 +83,10 @@ to the frozen ten-seed snapshot).
 - `research_lab/advanced.py` — eight advanced ML evaluation studies
 - `research_lab/report.py` — results tables, CSV, raw evidence and accessible SVG charts
 - `research_lab/verify.py` — numerical cross-platform reproduction checks
+- `research_lab/validation.py` — independent real-data benchmark validation
+- `research_lab/tracking.py` — local content-addressed experiment registry
+- `research_lab/pipeline.py` — one-command reproduce, verify, register, render
+- `dashboard/` — standalone offline evidence explorer
 - `tests/` — leakage, metric, calibration and report regression checks
 - `results/` — frozen evidence generated from actual executions
 - `docs/` — evaluation protocol, caveats and roadmap
