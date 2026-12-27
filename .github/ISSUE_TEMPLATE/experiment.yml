@@ -1,0 +1,20 @@
+name: Propose an experiment
+description: Propose a falsifiable research question and evaluation design
+title: "Experiment: "
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Research question and hypothesis
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Dataset, split protocol, baselines and metrics
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Risks, threats to validity and cost constraints

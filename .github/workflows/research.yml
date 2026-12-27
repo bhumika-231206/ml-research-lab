@@ -1,0 +1,40 @@
+name: Research reproducibility
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: research-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  reproduce:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@83679a892e2d95755f2dac6acb0bfd1e9ac5d548
+        with:
+          python-version: '3.12'
+      - name: Install version-pinned dependencies
+        run: |
+          python -m pip install --only-binary=:all: -r requirements.txt
+          python -m pip check
+      - name: Regression and evidence tests
+        run: python -m unittest discover -s tests -v
+      - name: Reproduce all 30 trials
+        run: |
+          python -m research_lab.report --output generated
+          python -m research_lab.verify generated/evidence.json
+          cat generated/README.md >> "$GITHUB_STEP_SUMMARY"

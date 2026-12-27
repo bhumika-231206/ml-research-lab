@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" role="img" aria-labelledby="title desc">
+<title id="title">ML Research Lab experiment summary</title>
+<desc id="desc">Mean across repeated trials for group leakage, calibration and distribution shift. Full numerical values are in the results table.</desc>
+<rect width="960" height="650" rx="20" fill="#101c2b"/>
+<g font-family="Arial, sans-serif" fill="#eaf2f8">
+<text x="40" y="43" font-size="24" font-weight="bold">ML RESEARCH LAB / EVIDENCE</text>
+<text x="40" y="66" font-size="13" fill="#9cb4c8">Means across repeated trials · bar scales begin at zero · see results for variability</text>
+<text x="40" y="105" font-size="19" font-weight="bold">Group leakage · AUROC</text>
+<text x="880" y="105" font-size="12" text-anchor="end" fill="#9cb4c8">0–1.00</text>
+<text x="40" y="144" font-size="14">row signal</text>
+<rect x="250" y="128" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="128" width="332.13" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="144" font-size="14">0.583</text>
+<text x="40" y="174" font-size="14">row identifier</text>
+<rect x="250" y="158" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="158" width="495.79" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="174" font-size="14">0.870</text>
+<text x="40" y="204" font-size="14">group signal</text>
+<rect x="250" y="188" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="188" width="337.85" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="204" font-size="14">0.593</text>
+<text x="40" y="234" font-size="14">group identifier</text>
+<rect x="250" y="218" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="218" width="337.85" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="234" font-size="14">0.593</text>
+<text x="40" y="283" font-size="19" font-weight="bold">Digit calibration · Brier loss (lower is better)</text>
+<text x="880" y="283" font-size="12" text-anchor="end" fill="#9cb4c8">0–0.25</text>
+<text x="40" y="322" font-size="14">raw</text>
+<rect x="250" y="306" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="306" width="104.95" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="322" font-size="14">0.046</text>
+<text x="40" y="352" font-size="14">sigmoid</text>
+<rect x="250" y="336" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="336" width="52.28" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="352" font-size="14">0.023</text>
+<text x="40" y="382" font-size="14">isotonic</text>
+<rect x="250" y="366" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="366" width="56.64" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="382" font-size="14">0.025</text>
+<text x="40" y="461" font-size="19" font-weight="bold">Monitoring under shift · AUROC</text>
+<text x="880" y="461" font-size="12" text-anchor="end" fill="#9cb4c8">0–1.00</text>
+<text x="40" y="500" font-size="14">reference</text>
+<rect x="250" y="484" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="484" width="493.35" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="500" font-size="14">0.866</text>
+<text x="40" y="530" font-size="14">covariate</text>
+<rect x="250" y="514" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="514" width="492.36" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="530" font-size="14">0.864</text>
+<text x="40" y="560" font-size="14">concept</text>
+<rect x="250" y="544" width="570" height="20" rx="4" fill="#293c50"/>
+<rect x="250" y="544" width="78.16" height="20" rx="4" fill="#55c6bd"/>
+<text x="840" y="560" font-size="14">0.137</text>
+</g></svg>
