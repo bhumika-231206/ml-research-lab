@@ -54,3 +54,7 @@ The full snapshot was generated on Python 3.12.16 with versions in requirements.
 Dependencies are version-pinned, not hash-locked. Cross-platform reproduction compares
 aggregate numerical differences: 0.01 by default, 0.05 for log loss, 0.01 for KS p-value,
 and 1e-6 for alarm rate. These tolerances are engineering checks, not statistical equivalence tests.
+
+## Phase 2 — advanced experiments
+See [advanced study protocols](ADVANCED_PROTOCOL.md) for studies 04–11, including the
+hardware-dependent inference benchmark and its special reproducibility treatment.

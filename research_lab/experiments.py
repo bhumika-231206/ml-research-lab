@@ -117,8 +117,11 @@ def drift_trial(seed):
 
 
 def run_studies(seeds=SEEDS):
+    from research_lab.advanced import ADVANCED_STUDIES
+
+    studies = dict(group_leakage=leakage_trial, calibration=calibration_trial, drift=drift_trial)
+    studies.update(ADVANCED_STUDIES)
     return {
         name: [{"seed": seed, "measurements": trial(seed)} for seed in seeds]
-        for name, trial in (("group_leakage", leakage_trial),
-                            ("calibration", calibration_trial), ("drift", drift_trial))
+        for name, trial in studies.items()
     }

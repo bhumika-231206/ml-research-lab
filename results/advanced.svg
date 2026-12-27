@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1550" width="1000" height="1550" role="img" aria-labelledby="title desc">
+<title id="title">ML Research Lab — advanced evidence</title>
+<desc id="desc">Eight panels show measured mean outcomes. See the results table for sample standard deviations. The timing panel is hardware dependent.</desc>
+<rect width="1000" height="1550" rx="24" fill="#101c2b"/>
+<g font-family="Arial,sans-serif" fill="#eaf2f8">
+<text x="38" y="48" font-size="28" font-weight="bold">ADVANCED RESEARCH / 8 STUDIES</text>
+<text x="38" y="76" font-size="15" fill="#9cb4c8">Measured means across seeds · each panel has its own scale</text>
+<rect x="25" y="97" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="125" font-size="20" font-weight="bold">04 · Rare-event classification / F1</text>
+<text x="950" y="125" font-size="12" text-anchor="end" fill="#9cb4c8">0–1</text>
+<text x="45" y="155" font-size="14">unweighted fixed</text>
+<rect x="280" y="139" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="139" width="214.75" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="155" font-size="14" text-anchor="end">0.370</text>
+<text x="45" y="184" font-size="14">unweighted tuned</text>
+<rect x="280" y="168" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="168" width="257.83" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="184" font-size="14" text-anchor="end">0.445</text>
+<text x="45" y="213" font-size="14">class weight tuned</text>
+<rect x="280" y="197" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="197" width="227.77" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="213" font-size="14" text-anchor="end">0.393</text>
+<text x="45" y="242" font-size="14">smote tuned</text>
+<rect x="280" y="226" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="226" width="228.24" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="242" font-size="14" text-anchor="end">0.394</text>
+<rect x="25" y="273" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="301" font-size="20" font-weight="bold">05 · Forecast evaluation / MAE</text>
+<text x="950" y="301" font-size="12" text-anchor="end" fill="#9cb4c8">0–3.3</text>
+<text x="45" y="331" font-size="14">random interpolation</text>
+<rect x="280" y="315" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="315" width="142.69" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="331" font-size="14" text-anchor="end">0.813</text>
+<text x="45" y="360" font-size="14">chronological</text>
+<rect x="280" y="344" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="344" width="517.86" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="360" font-size="14" text-anchor="end">2.950</text>
+<text x="45" y="389" font-size="14">last observation</text>
+<rect x="280" y="373" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="373" width="170.27" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="389" font-size="14" text-anchor="end">0.970</text>
+<rect x="25" y="449" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="477" font-size="20" font-weight="bold">06 · Hyperparameter evaluation / AUROC</text>
+<text x="950" y="477" font-size="12" text-anchor="end" fill="#9cb4c8">0–1</text>
+<text x="45" y="507" font-size="14">inner selected</text>
+<rect x="280" y="491" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="491" width="449.07" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="507" font-size="14" text-anchor="end">0.774</text>
+<text x="45" y="536" font-size="14">nested outer</text>
+<rect x="280" y="520" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="520" width="451.87" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="536" font-size="14" text-anchor="end">0.779</text>
+<text x="45" y="565" font-size="14">default outer</text>
+<rect x="280" y="549" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="549" width="451.33" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="565" font-size="14" text-anchor="end">0.778</text>
+<rect x="25" y="625" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="653" font-size="20" font-weight="bold">07 · Subgroup TPR gap</text>
+<text x="950" y="653" font-size="12" text-anchor="end" fill="#9cb4c8">0–1</text>
+<text x="45" y="683" font-size="14">global threshold</text>
+<rect x="280" y="667" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="667" width="83.21" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="683" font-size="14" text-anchor="end">0.143</text>
+<text x="45" y="712" font-size="14">group thresholds</text>
+<rect x="280" y="696" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="696" width="36.53" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="712" font-size="14" text-anchor="end">0.063</text>
+<rect x="25" y="801" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="829" font-size="20" font-weight="bold">08 · Permutation importance / AUROC drop</text>
+<text x="950" y="829" font-size="12" text-anchor="end" fill="#9cb4c8">0–0.394</text>
+<text x="45" y="859" font-size="14">feature a</text>
+<rect x="280" y="843" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="843" width="193.57" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="859" font-size="14" text-anchor="end">0.132</text>
+<text x="45" y="888" font-size="14">feature b</text>
+<rect x="280" y="872" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="872" width="134.32" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="888" font-size="14" text-anchor="end">0.091</text>
+<text x="45" y="917" font-size="14">joint signal</text>
+<rect x="280" y="901" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="901" width="517.86" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="917" font-size="14" text-anchor="end">0.352</text>
+<rect x="25" y="977" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="1005" font-size="20" font-weight="bold">09 · High-noise subgroup coverage</text>
+<text x="950" y="1005" font-size="12" text-anchor="end" fill="#9cb4c8">0–1</text>
+<text x="45" y="1035" font-size="14">global</text>
+<rect x="280" y="1019" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1019" width="465.18" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1035" font-size="14" text-anchor="end">0.802</text>
+<text x="45" y="1064" font-size="14">group conditional</text>
+<rect x="280" y="1048" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1048" width="525.13" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1064" font-size="14" text-anchor="end">0.905</text>
+<rect x="25" y="1153" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="1181" font-size="20" font-weight="bold">10 · Batch-128 median latency (µs)</text>
+<text x="950" y="1181" font-size="12" text-anchor="end" fill="#9cb4c8">0–5.48e+03</text>
+<text x="45" y="1211" font-size="14">logistic</text>
+<rect x="280" y="1195" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1195" width="17.65" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1211" font-size="14" text-anchor="end">166.620</text>
+<text x="45" y="1240" font-size="14">random forest</text>
+<rect x="280" y="1224" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1224" width="517.86" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1240" font-size="14" text-anchor="end">4889.568</text>
+<rect x="25" y="1329" width="950" height="166" rx="12" fill="#182b3d"/>
+<text x="45" y="1357" font-size="20" font-weight="bold">11 · Feature selection / AUROC</text>
+<text x="950" y="1357" font-size="12" text-anchor="end" fill="#9cb4c8">0–1</text>
+<text x="45" y="1387" font-size="14">all features</text>
+<rect x="280" y="1371" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1371" width="444.65" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1387" font-size="14" text-anchor="end">0.767</text>
+<text x="45" y="1416" font-size="14">validation selected</text>
+<rect x="280" y="1400" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1400" width="506.76" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1416" font-size="14" text-anchor="end">0.874</text>
+<text x="45" y="1445" font-size="14">oracle signal</text>
+<rect x="280" y="1429" width="580" height="20" rx="3" fill="#293c50"/>
+<rect x="280.00" y="1429" width="517.28" height="20" rx="3" fill="#55c6bd"/>
+<text x="950" y="1445" font-size="14" text-anchor="end">0.892</text>
+</g></svg>

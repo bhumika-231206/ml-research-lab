@@ -33,8 +33,8 @@ jobs:
           python -m pip check
       - name: Regression and evidence tests
         run: python -m unittest discover -s tests -v
-      - name: Reproduce all 30 trials
+      - name: Reproduce all 110 trials
         run: |
           python -m research_lab.report --output generated
           python -m research_lab.verify generated/evidence.json
-          cat generated/README.md >> "$GITHUB_STEP_SUMMARY"
+          cat generated/README.md generated/CONTRASTS.md >> "$GITHUB_STEP_SUMMARY"

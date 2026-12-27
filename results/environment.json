@@ -1,0 +1,7 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "machine": "x86_64",
+  "processor": "",
+  "timing": "Warm in-process predict_proba; wall-clock microseconds; CPU dependent"
+}

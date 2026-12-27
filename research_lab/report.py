@@ -6,8 +6,12 @@ import json
 from pathlib import Path
 from statistics import mean, stdev
 from html import escape
+import platform
+import csv
+import io
 
 from research_lab.experiments import SEEDS, run_studies
+from research_lab.advanced_report import advanced_figure, contrasts
 
 PANELS = [
     ("group_leakage", "Group leakage · AUROC", "auroc",
@@ -40,7 +44,7 @@ def summarize(studies):
 def markdown(summary, n):
     out = ["# Experiment results", "", f"Repeated split/generation trials: **{n}** per study.",
            "Numbers are mean ± sample SD across seeds (descriptive, not confidence intervals).",
-           "The digit trials overlap in observations, so they are not independent replications.", ""]
+           "Repeated splits of the digit data overlap in observations; SD is not an independent-sample confidence interval. CPU timings are local observations, not portable performance promises.", ""]
     for study, methods in sorted(summary.items()):
         out.extend([f"## {study.replace('_', ' ').title()}", "",
                     "| Condition | Metric | Mean | SD |", "|---|---|---:|---:|"])
@@ -86,10 +90,28 @@ def main():
     studies = run_studies(seeds)
     summary = summarize(studies)
     args.output.mkdir(parents=True, exist_ok=True)
-    evidence = {"schema_version": 1, "seeds": list(seeds), "trials": studies, "summary": summary}
+    evidence = {"schema_version": 2, "seeds": list(seeds), "trials": studies, "summary": summary}
     (args.output / "evidence.json").write_text(json.dumps(evidence, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     (args.output / "README.md").write_text(markdown(summary, len(seeds)), encoding="utf-8")
     (args.output / "summary.svg").write_text(figure(summary), encoding="utf-8")
+    (args.output / "advanced.svg").write_text(advanced_figure(summary), encoding="utf-8")
+    (args.output / "CONTRASTS.md").write_text(contrasts(studies), encoding="utf-8")
+    stream = io.StringIO()
+    writer = csv.writer(stream, lineterminator="\n")
+    writer.writerow(["study", "seed", "condition", "metric", "value"])
+    for study, rows in sorted(studies.items()):
+        for row in rows:
+            for condition, values in sorted(row["measurements"].items()):
+                if isinstance(values, dict):
+                    for metric, value in sorted(values.items()):
+                        writer.writerow([study, row["seed"], condition, metric, value])
+                else:
+                    writer.writerow([study, row["seed"], "split_diagnostic", condition, values])
+    (args.output / "trials.csv").write_text(stream.getvalue(), encoding="utf-8")
+    metadata = {"python": platform.python_version(), "system": platform.system(),
+                "machine": platform.machine(), "processor": platform.processor(),
+                "timing": "Warm in-process predict_proba; wall-clock microseconds; CPU dependent"}
+    (args.output / "environment.json").write_text(json.dumps(metadata, indent=2)+"\n", encoding="utf-8")
     print(f"Generated {len(studies)} studies × {len(seeds)} seeds in {args.output}")
 
 

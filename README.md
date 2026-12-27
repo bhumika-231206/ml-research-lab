@@ -9,7 +9,9 @@ This lab investigates *when* common ML evaluation practices become misleading, u
 controlled experiments with held-out data, explicit baselines, fixed seeds, and documented limitations.
 It is a learning and reproducibility project, not a published paper or production benchmark.
 
-![Three experiment panels with mean AUROC and Brier loss](results/summary.svg)
+**11 studies · 110 repeated trials · CPU-only · automated reproduction**
+
+![Three foundational experiment panels](results/summary.svg)
 
 ## Evidence at a glance
 
@@ -19,11 +21,25 @@ It is a learning and reproducibility project, not a published paper or productio
 | 02 · Probability calibration | Brier 0.0460 raw vs 0.0229 sigmoid on digit classification | Accuracy alone misses probability quality |
 | 03 · Distribution shift | Feature alarm 10/10 under nuisance shift, 1/10 under concept shift; concept AUROC 0.137 | Feature monitoring cannot certify label stability |
 
-[Full results and variability](results/README.md) · [Raw trial evidence](results/evidence.json) ·
+## Advanced experiments
+
+| Study | Mean result across 10 trials | Interpretation |
+|---|---|---|
+| 04 · Imbalance | Unweighted F1 0.370 fixed vs 0.445 validation-tuned; tuned SMOTE 0.394 | Resampling is not automatically better |
+| 05 · Temporal forecasting | Chronological MAE 2.950 vs persistence 0.970; mixed-time MAE 0.813 | Interpolation is not future forecast evidence |
+| 06 · Nested tuning | Outer AUROC 0.779 tuned vs 0.778 default | Tuning adds little in this setting |
+| 07 · Subgroup fairness | TPR gap 0.144 → 0.063; FPR gap 0.068 → 0.283 | Improving one fairness criterion can worsen another |
+| 08 · Explainability | Joint correlated-feature permutation AUROC drop 0.352 vs individual 0.132 and 0.091 | Feature-level attributions can conceal shared information |
+| 09 · Conformal uncertainty | High-noise coverage 80.2% → 90.5%; mean interval width 4.142 → 3.021 | Conditional calibration changes coverage and efficiency |
+| 10 · CPU inference | Logistic AUROC 0.955 vs forest 0.996; batch-128 median latency means 167 vs 4,890 µs locally | Speed/accuracy tradeoff; timings depend on hardware |
+| 11 · Feature selection | Test AUROC 0.767 all features vs 0.874 validation-selected; oracle 0.892 | Selection can help with high-dimensional noise |
+
+![Eight advanced experiment panels](results/advanced.svg)
+
+[Full results and variability](results/README.md) · [Raw trial evidence](results/evidence.json) · [Long-format CSV](results/trials.csv) · [Within-seed contrasts](results/CONTRASTS.md) · [Advanced protocols](docs/ADVANCED_PROTOCOL.md) ·
 [Evaluation protocol](docs/PROTOCOL.md) · [Research roadmap](docs/ROADMAP.md)
 
-The first and third studies use synthetic data by design. The second uses scikit-learn's
-bundled optical digits data. No medical, financial or production performance claims are made.
+The calibration and CPU inference studies use scikit-learn's bundled optical digits data. All other studies use synthetic data by design. No medical, financial or production performance claims are made.
 Repeated split results are descriptive and not independent confidence intervals.
 
 ## Reproduce
@@ -47,7 +63,8 @@ to the frozen ten-seed snapshot).
 ## Structure
 
 - `research_lab/experiments.py` — dataset generators, split protocols, model fitting and metrics
-- `research_lab/report.py` — results tables, raw evidence and accessible SVG chart
+- `research_lab/advanced.py` — eight advanced ML evaluation studies
+- `research_lab/report.py` — results tables, CSV, raw evidence and accessible SVG charts
 - `research_lab/verify.py` — numerical cross-platform reproduction checks
 - `tests/` — leakage, metric, calibration and report regression checks
 - `results/` — frozen evidence generated from actual executions
@@ -57,8 +74,8 @@ to the frozen ten-seed snapshot).
 
 GitHub Actions reproduces the entire suite on pushes to main, pull requests, weekly,
 and on manual dispatch. The workflow uses standard public GitHub-hosted CPU runners,
-read-only permissions and a 12-minute cap. It publishes metrics in the run summary,
-not automated commits. Dependency update PRs are limited and require review.
+read-only permissions and a 12-minute cap. It publishes metrics and preselected contrasts in the run summary,
+not automated commits. Timing and serialized sizes are remeasured, not forced into cross-host equality. Dependency update PRs are limited and require review.
 No hosting subscription, GPU service, cloud database, or paid API is used.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for experiment proposal and review standards.

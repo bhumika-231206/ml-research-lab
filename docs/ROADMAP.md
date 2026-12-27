@@ -1,13 +1,24 @@
 # Research roadmap
 
-Completed studies: grouped evaluation leakage, held-out probability calibration, and feature/concept drift.
+## Completed: 11 studies, 110 repeated trials
+1. Grouped evaluation leakage
+2. Held-out probability calibration
+3. Feature/concept drift
+4. Imbalanced classification and threshold selection
+5. Temporal one-step forecasting and split integrity
+6. Nested hyperparameter evaluation
+7. Synthetic subgroup error disparities
+8. Correlated-feature permutation importance
+9. Split-conformal prediction intervals
+10. CPU inference performance and serialized model size
+11. Supervised feature selection and stability
 
-Next studies (proposed, not completed):
-- Imbalanced classification: threshold selection on validation; PR-AUC and calibration.
-- Temporal validation: rolling-origin versus random split on nonstationary synthetic series.
-- Hyperparameter sensitivity: nested cross-validation and uncertainty reporting.
-- Subgroup analysis: synthetic error disparity, calibration and uncertainty; avoid claims about real groups.
-- Runtime benchmark: isolated CPU inference, batch-size and warm-up controls.
+## Proposed extensions (not completed)
+- Independent real-world dataset validation with provenance and explicit licenses.
+- Calibrated uncertainty under distribution shift and interval-weighted scoring.
+- Nested model-family selection and larger sensitivity analysis.
+- Dedicated local experiment dashboard, compute-controlled regression benchmarking.
+- External methodological review and independent reproduction.
 
-Each study must specify dataset provenance, hypotheses, estimand, controls, repeat seeds,
-appropriate metrics, limitations, and tests before entering the main results index.
+All future studies must state the estimand, baselines, split boundary, metrics, limits,
+dependency requirements and reviewer-visible evidence. Negative results remain in the report.
