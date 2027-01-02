@@ -98,5 +98,6 @@ and on manual dispatch. The workflow uses standard public GitHub-hosted CPU runn
 read-only permissions and a 12-minute cap. It publishes metrics and preselected contrasts in the run summary,
 not automated commits. Timing and serialized sizes are remeasured, not forced into cross-host equality. Dependency update PRs are limited and require review.
 No hosting subscription, GPU service, cloud database, or paid API is used.
+See the [maintenance guide](docs/MAINTENANCE.md) for independent reproduction and CI troubleshooting.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for experiment proposal and review standards.

@@ -39,10 +39,14 @@ jobs:
           cat generated/README.md generated/CONTRASTS.md generated/validation/README.md >> "$GITHUB_STEP_SUMMARY"
       - name: Interactive dashboard smoke test
         run: |
-          python -c 'from pathlib import Path; s=Path("dashboard/index.html").read_text(); Path("/tmp/lab-dashboard.js").write_text(s.split("<script>")[1].split("</script>")[0])'
-          node --check /tmp/lab-dashboard.js
+          python -c 'from pathlib import Path; pairs=[("dashboard/index.html","reference"),("generated-dashboard/index.html","generated")]; [Path("/tmp/lab-"+name+".js").write_text(Path(path).read_text().split("<script>")[1].split("</script>")[0]) for path,name in pairs]'
+          node --check /tmp/lab-reference.js
+          node --check /tmp/lab-generated.js
           if command -v google-chrome >/dev/null 2>&1; then
-            python tests/browser_smoke.py generated-dashboard/index.html
+            python tests/browser_smoke.py generated-dashboard/index.html --chrome google-chrome
+          elif command -v chromium >/dev/null 2>&1; then
+            python tests/browser_smoke.py generated-dashboard/index.html --chrome chromium
           else
-            echo "Browser binary unavailable; syntax and Python evidence checks passed." >> "$GITHUB_STEP_SUMMARY"
+            echo "Browser required for interactive checks; syntax and Python checks passed, but browser validation did not run." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
           fi
